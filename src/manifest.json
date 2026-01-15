@@ -1,0 +1,21 @@
+{
+    "testId": "961849ff-5014-42f2-9a51-60925cde0f2c",
+    "name": "BrandGuard",
+    "version": "1.0.0",
+    "manifestVersion": 2,
+    "requirements": {
+        "apps": [
+            {
+                "name": "Express",
+                "apiVersion": 1
+            }
+        ]
+    },
+    "entryPoints": [
+        {
+            "type": "panel",
+            "id": "panel1",
+            "main": "index.html"
+        }
+    ]
+}
